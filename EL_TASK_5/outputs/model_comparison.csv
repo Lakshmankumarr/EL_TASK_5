@@ -1,0 +1,4 @@
+Model,Train_Accuracy,Test_Accuracy,CV_Mean,CV_Std
+"Decision Tree (Unlimited, depth=10)",1.0,0.9854,0.9971,0.0059
+Decision Tree (max_depth=5),0.9293,0.8439,0.8976,0.0315
+Random Forest (100 trees),1.0,0.9854,0.9971,0.0059

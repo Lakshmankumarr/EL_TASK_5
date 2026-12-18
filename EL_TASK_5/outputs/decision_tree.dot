@@ -1,0 +1,33 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", fontname="Helvetica", fontsize=10];
+edge [fontname="Helvetica", fontsize=9];
+0 [label="cp <= 0.50\ngini = 0.499\nsamples = 820\nvalue = [397, 423]\nclass = Disease (1)", fillcolor="#DCE8F7"];
+1 [label="ca <= 0.50\ngini = 0.371\nsamples = 398\nvalue = [300, 98]\nclass = No Disease (0)", fillcolor="#FCE4D6"];
+2 [label="thal <= 2.50\ngini = 0.500\nsamples = 177\nvalue = [87, 90]\nclass = Disease (1)", fillcolor="#DCE8F7"];
+3 [label="gini = 0.354\nsamples = 100\nvalue = [23, 77]\nclass = Disease (1)", fillcolor="#DCE8F7"];
+4 [label="gini = 0.281\nsamples = 77\nvalue = [64, 13]\nclass = No Disease (0)", fillcolor="#FCE4D6"];
+2 -> 3 [label="True"];
+2 -> 4 [label="False"];
+5 [label="trestbps <= 109.00\ngini = 0.070\nsamples = 221\nvalue = [213, 8]\nclass = No Disease (0)", fillcolor="#FCE4D6"];
+6 [label="gini = 0.426\nsamples = 13\nvalue = [9, 4]\nclass = No Disease (0)", fillcolor="#FCE4D6"];
+7 [label="gini = 0.038\nsamples = 208\nvalue = [204, 4]\nclass = No Disease (0)", fillcolor="#FCE4D6"];
+5 -> 6 [label="True"];
+5 -> 7 [label="False"];
+1 -> 2 [label="True"];
+1 -> 5 [label="False"];
+8 [label="thal <= 2.50\ngini = 0.354\nsamples = 422\nvalue = [97, 325]\nclass = Disease (1)", fillcolor="#DCE8F7"];
+9 [label="oldpeak <= 2.10\ngini = 0.234\nsamples = 317\nvalue = [43, 274]\nclass = Disease (1)", fillcolor="#DCE8F7"];
+10 [label="gini = 0.183\nsamples = 295\nvalue = [30, 265]\nclass = Disease (1)", fillcolor="#DCE8F7"];
+11 [label="gini = 0.483\nsamples = 22\nvalue = [13, 9]\nclass = No Disease (0)", fillcolor="#FCE4D6"];
+9 -> 10 [label="True"];
+9 -> 11 [label="False"];
+12 [label="thalach <= 132.50\ngini = 0.500\nsamples = 105\nvalue = [54, 51]\nclass = No Disease (0)", fillcolor="#FCE4D6"];
+13 [label="gini = 0.000\nsamples = 15\nvalue = [15, 0]\nclass = No Disease (0)", fillcolor="#FCE4D6"];
+14 [label="gini = 0.491\nsamples = 90\nvalue = [39, 51]\nclass = Disease (1)", fillcolor="#DCE8F7"];
+12 -> 13 [label="True"];
+12 -> 14 [label="False"];
+8 -> 9 [label="True"];
+8 -> 12 [label="False"];
+0 -> 1 [label="True"];
+0 -> 8 [label="False"];
+}

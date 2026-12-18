@@ -1,0 +1,14 @@
+Feature,Importance
+ca,0.1338
+cp,0.1306
+oldpeak,0.1225
+thal,0.1157
+thalach,0.115
+age,0.086
+chol,0.0815
+trestbps,0.0627
+exang,0.0519
+slope,0.0456
+sex,0.0268
+restecg,0.0191
+fbs,0.009
